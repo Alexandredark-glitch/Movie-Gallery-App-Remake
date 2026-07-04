@@ -32,9 +32,8 @@ const Home = () => {
         const data = !searchTerm.trim() ? await getPopular() : await GetMovies(searchTerm) 
           setArr(data);
            
-        if(searchTerm.trim() && data.length > 0) {
+        
           await test(searchTerm, data[0]);
-        }
       }
       catch (error) {
           setError(`An error occurred, please try again later`);

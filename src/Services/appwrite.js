@@ -12,6 +12,7 @@ const client = new Client()
 const database = new Databases(client);
 
 
+
 export const test = async (searchterm, movie) => {
     try {
         const result = await database.listDocuments(databaseId, metricId, [

@@ -1,10 +1,6 @@
 import SearchSvg from "../assets/search.svg"
 const Search = ({ searchTerm, setSearchTerm }) => {
     
-    const changeInputHandler = (e) => {
-        const value = e.target.value;
-        setSearchTerm(value);
-    }
     return (
         <div className="search">
             <div>
@@ -13,7 +9,7 @@ const Search = ({ searchTerm, setSearchTerm }) => {
                     type="text"
                     placeholder="Search through thousands of movies"
                     value={searchTerm}
-                    onChange={changeInputHandler}
+                    onChange={(e) => setSearchTerm(e.target.value)}
                 />
                
                 
