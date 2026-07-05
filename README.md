@@ -13,8 +13,8 @@ A movie discovery app built with **React 18**, **Zustand**, and **Appwrite**, fe
 ---
 
 ### 🔗 Live Demo & Source
-- **Live Demo:** [https://alexandredark-glitch.github.io/[your-repo-name]/](https://alexandredark-glitch.github.io/[your-repo-name]/)
-- **Source Code:** [https://github.com/Alexandredark-glitch/[your-repo-name]](https://github.com/Alexandredark-glitch/[your-repo-name])
+- **Live Demo:** https://alexandredark-glitch.github.io/Movie-Gallery-App-Remake
+- **Source Code:** https://github.com/Alexandredark-glitch/Movie-Gallery-App-Remake
 
 ---
 
